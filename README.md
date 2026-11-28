@@ -13,6 +13,9 @@ The Company: Investor Relations Page
  - 1 day.
 
 3. Tools, programs, frameworks, and libraries used
+
+
+
 		Tool																		Purpose
 		Visual Studio Code											Code editor
 		Google Chrome (DevTools device mode)		Preview, debugging, and responsive testing

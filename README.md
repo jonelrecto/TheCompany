@@ -38,7 +38,11 @@ An internet connection is needed the first time, because Bootstrap, Bootstrap Ic
 
 
 project/
+
 index.html        # All page markup
+
 css/style.css     # Custom styles and responsive rules
+
 img/              # Hero carousel images
+
 README.md         # This file

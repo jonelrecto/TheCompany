@@ -27,12 +27,16 @@ The Company: Investor Relations Page
 
 
 3. How to Run
+
+
 Download or clone the project.
 Open index.html in a modern browser (double-click it).
 An internet connection is needed the first time, because Bootstrap, Bootstrap Icons, and Google Fonts load from CDNs.
 
 
 4. Project Structure
+
+
 project/
 index.html        # All page markup
 css/style.css     # Custom styles and responsive rules
